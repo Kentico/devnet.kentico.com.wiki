@@ -6,11 +6,9 @@ When you decide to open-source some of your code it's always a good idea to make
 #Recommended project structure
 
 
-`
-git init
-git remote add origin git@github:owner/repo.git
-git pull origin master
-`
+    git init
+    git remote add origin git@github:owner/repo.git
+    git pull origin master
 
 `git clone git@github:owner/repo.git .`
 https://docs.kentico.com/display/K10/Object+types+supported+by+continuous+integration
